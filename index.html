@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Global Currency Converter</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- Google Font -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Logo -->
+        <div class="logo">
+
+            <div class="logo-icon">
+                <i class="fa-solid fa-earth-americas"></i>
+            </div>
+
+            <h1>Global Currency Converter</h1>
+
+            <p>Convert currencies instantly with live exchange rates.</p>
+
+        </div>
+
+        <!-- Amount -->
+        <div class="amount">
+
+            <label>Amount</label>
+
+            <input type="number" placeholder="Enter amount" value="1">
+
+        </div>
+
+        <!-- Currency Section -->
+        <div class="dropdown">
+
+            <!-- From -->
+            <div class="from">
+
+                <p>From</p>
+
+                <div class="select-container">
+
+                    <img src="https://flagsapi.com/US/flat/64.png">
+
+                    <select name="from"></select>
+
+                </div>
+
+            </div>
+
+            <!-- Exchange Icon -->
+            <div class="exchange">
+
+                <i class="fa-solid fa-right-left"></i>
+
+            </div>
+
+            <!-- To -->
+            <div class="to">
+
+                <p>To</p>
+
+                <div class="select-container">
+
+                    <img src="https://flagsapi.com/IN/flat/64.png">
+
+                    <select name="to"></select>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Result -->
+        <div class="msg">
+
+            1 USD = 83.45 INR
+
+        </div>
+
+        <!-- Button -->
+        <button>
+
+            <i class="fa-solid fa-arrow-right-arrow-left"></i>
+            Convert Currency
+
+        </button>
+
+    </div>
+
+    <script src="codes.js"></script>
+    <script src="app.js"></script>
+
+</body>
+
+</html>
